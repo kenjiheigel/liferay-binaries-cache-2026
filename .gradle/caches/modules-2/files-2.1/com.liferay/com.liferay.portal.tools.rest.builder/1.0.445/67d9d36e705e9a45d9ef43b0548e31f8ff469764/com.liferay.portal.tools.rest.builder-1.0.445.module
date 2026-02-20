@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.liferay",
+    "module": "com.liferay.portal.tools.rest.builder",
+    "version": "1.0.445",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.liferay",
+          "module": "org.freemarker",
+          "version": {
+            "requires": "2.3.33.LIFERAY-PATCHED-2"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.puppycrawl.tools",
+          "module": "checkstyle",
+          "version": {
+            "requires": "8.43"
+          }
+        },
+        {
+          "group": "commons-io",
+          "module": "commons-io",
+          "version": {
+            "requires": "2.19.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "com.liferay.portal.tools.rest.builder-1.0.445.jar",
+          "url": "com.liferay.portal.tools.rest.builder-1.0.445.jar",
+          "size": 1448767,
+          "sha512": "a776247627042821a6fb4eff99fb426156551c20f771d25c22b357b68ec2dd826b3df97bb2896675ad60965bffb69c7e47aa7947617d00c62ef5528498142de2",
+          "sha256": "0a3a5b5e29c71b435acd9d45ea344865e358011757ea6b0e71437c5cba243544",
+          "sha1": "31d4dc1caa27c5c364a1fb77fa44f53c525c99ad",
+          "md5": "cac5debe469b3ed2671dc60fed2b6313"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.liferay",
+          "module": "org.freemarker",
+          "version": {
+            "requires": "2.3.33.LIFERAY-PATCHED-2"
+          },
+          "excludes": [
+            {
+              "group": "*",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "com.puppycrawl.tools",
+          "module": "checkstyle",
+          "version": {
+            "requires": "8.43"
+          }
+        },
+        {
+          "group": "commons-io",
+          "module": "commons-io",
+          "version": {
+            "requires": "2.19.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "com.liferay.portal.tools.rest.builder-1.0.445.jar",
+          "url": "com.liferay.portal.tools.rest.builder-1.0.445.jar",
+          "size": 1448767,
+          "sha512": "a776247627042821a6fb4eff99fb426156551c20f771d25c22b357b68ec2dd826b3df97bb2896675ad60965bffb69c7e47aa7947617d00c62ef5528498142de2",
+          "sha256": "0a3a5b5e29c71b435acd9d45ea344865e358011757ea6b0e71437c5cba243544",
+          "sha1": "31d4dc1caa27c5c364a1fb77fa44f53c525c99ad",
+          "md5": "cac5debe469b3ed2671dc60fed2b6313"
+        }
+      ]
+    }
+  ]
+}

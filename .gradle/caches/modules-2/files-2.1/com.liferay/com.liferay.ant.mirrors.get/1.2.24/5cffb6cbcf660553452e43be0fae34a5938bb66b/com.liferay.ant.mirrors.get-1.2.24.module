@@ -1,0 +1,60 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.liferay",
+    "module": "com.liferay.ant.mirrors.get",
+    "version": "1.2.24",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "com.liferay.ant.mirrors.get-1.2.24.jar",
+          "url": "com.liferay.ant.mirrors.get-1.2.24.jar",
+          "size": 16682,
+          "sha512": "f7a11aa5ae5f91622a06decdddfa8e76f0dc65a76c3663eddea0a5ce13592cebcfd86857302670a5566a86a6c3a01e0db724db0f0df8bc51ed31ff686d5788c6",
+          "sha256": "11ca73b2803fa9ec30939ae4efe1ad658b34f3f0c480ae2e3d0d8e69b7a317ee",
+          "sha1": "08513584a1e899882058a18e8e4cf9b8797bfb49",
+          "md5": "9ecc9d277d78e7dde20977a21e7c5460"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "com.liferay.ant.mirrors.get-1.2.24.jar",
+          "url": "com.liferay.ant.mirrors.get-1.2.24.jar",
+          "size": 16682,
+          "sha512": "f7a11aa5ae5f91622a06decdddfa8e76f0dc65a76c3663eddea0a5ce13592cebcfd86857302670a5566a86a6c3a01e0db724db0f0df8bc51ed31ff686d5788c6",
+          "sha256": "11ca73b2803fa9ec30939ae4efe1ad658b34f3f0c480ae2e3d0d8e69b7a317ee",
+          "sha1": "08513584a1e899882058a18e8e4cf9b8797bfb49",
+          "md5": "9ecc9d277d78e7dde20977a21e7c5460"
+        }
+      ]
+    }
+  ]
+}

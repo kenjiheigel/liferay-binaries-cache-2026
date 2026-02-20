@@ -1,0 +1,106 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.liferay",
+    "module": "com.liferay.lang.builder",
+    "version": "1.0.58",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.liferay",
+          "module": "org.apache.logging.log4j.core",
+          "version": {
+            "requires": "2.17.1.LIFERAY-PATCHED-2"
+          }
+        },
+        {
+          "group": "commons-io",
+          "module": "commons-io",
+          "version": {
+            "requires": "2.19.0"
+          }
+        },
+        {
+          "group": "io.github.firemaples",
+          "module": "microsoft-translator-java-api",
+          "version": {
+            "requires": "0.8.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "com.liferay.lang.builder-1.0.58.jar",
+          "url": "com.liferay.lang.builder-1.0.58.jar",
+          "size": 673282,
+          "sha512": "e464dc44259c6ccfaa85f8946d5b67961088b86945d7ce73cd42c5166666315396d267cb899d12958dda5a0af7caa783b287ff4570befc086cd113ea9e24073a",
+          "sha256": "7746fb46c0e79bce3cb66112984d4e2d219c2f0e6ff0f46ac2b961c8e6162ef2",
+          "sha1": "edc307c8422257d198a7120b34751e50002561ad",
+          "md5": "c5376c65c4600a3fd700fb6403ed1fd0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.liferay",
+          "module": "org.apache.logging.log4j.core",
+          "version": {
+            "requires": "2.17.1.LIFERAY-PATCHED-2"
+          }
+        },
+        {
+          "group": "commons-io",
+          "module": "commons-io",
+          "version": {
+            "requires": "2.19.0"
+          }
+        },
+        {
+          "group": "io.github.firemaples",
+          "module": "microsoft-translator-java-api",
+          "version": {
+            "requires": "0.8.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "com.liferay.lang.builder-1.0.58.jar",
+          "url": "com.liferay.lang.builder-1.0.58.jar",
+          "size": 673282,
+          "sha512": "e464dc44259c6ccfaa85f8946d5b67961088b86945d7ce73cd42c5166666315396d267cb899d12958dda5a0af7caa783b287ff4570befc086cd113ea9e24073a",
+          "sha256": "7746fb46c0e79bce3cb66112984d4e2d219c2f0e6ff0f46ac2b961c8e6162ef2",
+          "sha1": "edc307c8422257d198a7120b34751e50002561ad",
+          "md5": "c5376c65c4600a3fd700fb6403ed1fd0"
+        }
+      ]
+    }
+  ]
+}
